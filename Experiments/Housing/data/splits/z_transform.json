@@ -1,0 +1,18 @@
+{
+  "columns": [
+    "Latitude",
+    "Longitude",
+    "HouseAge"
+  ],
+  "maximum": [
+    41.95,
+    -114.31,
+    52.0
+  ],
+  "minimum": [
+    32.54,
+    -124.35,
+    1.0
+  ],
+  "source": "full published California Housing dataset ranges"
+}

@@ -1,0 +1,28 @@
+build/
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.venv*/
+
+# Raw datasets
+/Experiments/Housing/data/california/
+/Experiments/NHANES/data/nhanes/
+*.xpt
+*.pkz
+
+# Download caches and prepared samples
+/Experiments/Housing/data/splits/local/
+/Experiments/NHANES/data/splits/local/
+
+# Generated logs
+[Ll]ogs/
+*.log
+
+# Keep experiment log folders visible without publishing their contents.
+!/Experiments/Housing/**/logs/
+/Experiments/Housing/**/logs/*
+!/Experiments/Housing/**/logs/.gitkeep
+!/Experiments/NHANES/**/logs/
+/Experiments/NHANES/**/logs/*
+!/Experiments/NHANES/**/logs/.gitkeep
